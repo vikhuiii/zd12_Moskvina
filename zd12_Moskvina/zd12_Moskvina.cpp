@@ -1,17 +1,19 @@
 ﻿#include <Windows.h>
 #include <iostream>
 #include <string>
+#include <conio.h>
 
 int main(int argc, char* argv[])
 {
-	int start = std::stoi(argv[1]);
-	int end = std::stoi(argv[2]);
-	int count = 0;
+	setlocale(LC_ALL, "Russian");
 
 	if (argc != 3) {
 		std::cout << "Ошибка\n";
 		return 1;
 	}
+	int start = std::stoi(argv[1]);
+	int end = std::stoi(argv[2]);
+	int count = 0;
 
 	for (int i = start; i <= end; i++) {
 		int last = i % 10;
@@ -23,5 +25,6 @@ int main(int argc, char* argv[])
 		if (first == last) count++;
 	}
 	std::cout << "Количество чисел с одинаковой первой и последней цифрой: " << count << std::endl;
+	_getch();
 }
 

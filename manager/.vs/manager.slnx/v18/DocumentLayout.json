@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\moskv\\zd12_Moskvina\\manager\\",
+  "WorkspaceRootPath": "C:\\Users\\emosk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\zd12_Moskvina1\\zd12_Moskvina\\manager\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{81A8C714-F5F2-4B0F-8086-A65AC43DC24D}|manager.vcxproj|C:\\moskv\\zd12_Moskvina\\manager\\manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{81A8C714-F5F2-4B0F-8086-A65AC43DC24D}|manager.vcxproj|solutionrelative:manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{8D2026E3-14EF-4C1D-B83F-2405BF006F93}|..\\zd12_Moskvina\\zd12_Moskvina.vcxproj|C:\\Users\\emosk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\zd12_Moskvina1\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8D2026E3-14EF-4C1D-B83F-2405BF006F93}|..\\zd12_Moskvina\\zd12_Moskvina.vcxproj|C:\\moskv\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{81A8C714-F5F2-4B0F-8086-A65AC43DC24D}|manager.vcxproj|C:\\Users\\emosk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\zd12_Moskvina1\\zd12_Moskvina\\manager\\manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{81A8C714-F5F2-4B0F-8086-A65AC43DC24D}|manager.vcxproj|solutionrelative:manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -17,30 +17,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "zd12_Moskvina.cpp",
-              "DocumentMoniker": "C:\\moskv\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp",
-              "RelativeDocumentMoniker": "..\\zd12_Moskvina\\zd12_Moskvina.cpp",
-              "ToolTip": "C:\\moskv\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp",
-              "RelativeToolTip": "..\\zd12_Moskvina\\zd12_Moskvina.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-03T10:55:31.802Z",
-              "OwnerCaption": "%3"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "zd12_Moskvina.cpp",
+              "DocumentMoniker": "C:\\Users\\emosk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\zd12_Moskvina1\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "RelativeDocumentMoniker": "..\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "ToolTip": "C:\\Users\\emosk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\zd12_Moskvina1\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "RelativeToolTip": "..\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T18:23:14.815Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "manager.cpp",
-              "DocumentMoniker": "C:\\moskv\\zd12_Moskvina\\manager\\manager.cpp",
+              "DocumentMoniker": "C:\\Users\\emosk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\zd12_Moskvina1\\zd12_Moskvina\\manager\\manager.cpp",
               "RelativeDocumentMoniker": "manager.cpp",
-              "ToolTip": "C:\\moskv\\zd12_Moskvina\\manager\\manager.cpp",
+              "ToolTip": "C:\\Users\\emosk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\zd12_Moskvina1\\zd12_Moskvina\\manager\\manager.cpp",
               "RelativeToolTip": "manager.cpp",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAGMAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-03T10:54:45.173Z",
               "EditorCaption": "",

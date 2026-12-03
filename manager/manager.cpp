@@ -1,6 +1,7 @@
 ﻿#include <iostream>
 #include <string>
-#include <windows.h>
+#include <Windows.h>
+#include <conio.h>
 
 struct ProcessInfo {
     int type;
@@ -54,66 +55,89 @@ int main()
                 processes[prCount].hTread = piApp.hThread;
                 prCount++;
 
+                std::cout << "Taskmgr запущен.\n";
+
                 break;
             }
             case 2: {
                 wchar_t appName[] = L"C:\\Windows\\System32\\ping.exe";
+                wchar_t cmd[300];
+
+                std::wcout << L"Введите параметры запуска одной строкой\n";
+                std::wcin.ignore();
+                std::wcin.getline(cmd, 300);
+
                 STARTUPINFO si;
                 PROCESS_INFORMATION piApp;
                 ZeroMemory(&si, sizeof(STARTUPINFO));
                 si.cb = sizeof(STARTUPINFO);
 
-                if (!CreateProcess(appName, NULL, NULL, NULL, FALSE,
+                if (!CreateProcess(appName, cmd, NULL, NULL, FALSE,
                     CREATE_NEW_CONSOLE, NULL, NULL, &si, &piApp)) {
                     std::cout << "Ошибка запуска";
                     continue;
                 }
 
-                processes[prCount].type = 1;
+                processes[prCount].type = 2;
                 processes[prCount].id = piApp.dwProcessId;
                 processes[prCount].hProcess = piApp.hProcess;
                 processes[prCount].hTread = piApp.hThread;
                 prCount++;
+
+                std::cout << "Ping запущен.\n";
+
                 break;
 
             }
             case 3: {
-                int start, end;
-                std::cout << "Введите начало\n";
-                std::cin >> start;
-                std::cout << "Введите конец\n";
-                std::cin >> end;
+                wchar_t appName[] = L"C:\\Users\\emosk\\OneDrive\\Рабочий стол\\учеба\\zd12_Moskvina1\\zd12_Moskvina\\manager\\x64\\Debug\\zd12_Moskvina.exe";
+                wchar_t cmd[300];
 
-                wchar_t appName[] = L"C:\\moskv\\zd12_Moskvina\\manager\\x64\\Debug\\zd12_Moskvina.exe";
+                std::wcout << L"Введите диапазон(2 числа) одной строкой\n";
+                std::wcin.ignore();
+                std::wcin.getline(cmd, 300);
+
                 STARTUPINFO si;
                 PROCESS_INFORMATION piApp;
                 ZeroMemory(&si, sizeof(STARTUPINFO));
                 si.cb = sizeof(STARTUPINFO);
 
-                if (!CreateProcess(appName, NULL, NULL, NULL, FALSE,
-                    CREATE_NEW_CONSOLE, NULL, NULL, &si, &piApp)) {
+                if (!CreateProcess(appName, cmd, NULL, NULL, FALSE,
+                    NULL, NULL, NULL, &si, &piApp)) {
                     std::cout << "Ошибка запуска";
                     continue;
                 }
 
-                processes[prCount].type = 1;
+                processes[prCount].type = 3;
                 processes[prCount].id = piApp.dwProcessId;
                 processes[prCount].hProcess = piApp.hProcess;
                 processes[prCount].hTread = piApp.hThread;
                 prCount++;
+
+                std::cout << "Задание запущено\n";
                 break; 
             }
             case 4: {
                 int online = 0;
+                std::cout << "Список процессов:\n";
                 for (int i = 0;i < prCount;i++) {
                     std::cout << "Процесс " << processes[i].id << ": ";
                     PrintName(processes[i].type);
                     std::cout << "; ";
                     DWORD result = WaitForSingleObject(processes[i].hProcess, 0);
 
-                    std::cout << std::endl;
+                    std::string status;
+                    if (result == WAIT_OBJECT_0) status = "Завершен";
+                    else if (result == WAIT_TIMEOUT) {
+                        status = "Работает";
+                        online++;
+                    }
+                    else status = "Ошибка";
 
+
+                    std::cout << std::endl;
                 }
+                std::cout << "Работающих процессов: " << online << std::endl;
                 break;
             }
             case 5: {
