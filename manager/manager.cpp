@@ -104,10 +104,15 @@ int main()
                 break; 
             }
             case 4: {
+                int online = 0;
                 for (int i = 0;i < prCount;i++) {
                     std::cout << "Процесс " << processes[i].id << ": ";
                     PrintName(processes[i].type);
+                    std::cout << "; ";
+                    DWORD result = WaitForSingleObject(processes[i].hProcess, 0);
+
                     std::cout << std::endl;
+
                 }
                 break;
             }

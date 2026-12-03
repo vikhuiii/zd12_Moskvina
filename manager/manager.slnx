@@ -3,6 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="../zd12_Moskvina/zd12_Moskvina.vcxproj" />
-  <Project Path="manager.vcxproj" />
+  <Project Path="../zd12_Moskvina/zd12_Moskvina.vcxproj" Id="8d2026e3-14ef-4c1d-b83f-2405bf006f93" />
+  <Project Path="manager.vcxproj" Id="81a8c714-f5f2-4b0f-8086-a65ac43dc24d" />
 </Solution>
