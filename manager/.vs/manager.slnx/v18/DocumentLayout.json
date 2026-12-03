@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\moskv\\zd12_Moskvina\\manager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81A8C714-F5F2-4B0F-8086-A65AC43DC24D}|manager.vcxproj|C:\\moskv\\zd12_Moskvina\\manager\\manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{81A8C714-F5F2-4B0F-8086-A65AC43DC24D}|manager.vcxproj|solutionrelative:manager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D2026E3-14EF-4C1D-B83F-2405BF006F93}|..\\zd12_Moskvina\\zd12_Moskvina.vcxproj|C:\\moskv\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "zd12_Moskvina.cpp",
+              "DocumentMoniker": "C:\\moskv\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "RelativeDocumentMoniker": "..\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "ToolTip": "C:\\moskv\\zd12_Moskvina\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "RelativeToolTip": "..\\zd12_Moskvina\\zd12_Moskvina.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T10:55:31.802Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "manager.cpp",
+              "DocumentMoniker": "C:\\moskv\\zd12_Moskvina\\manager\\manager.cpp",
+              "RelativeDocumentMoniker": "manager.cpp",
+              "ToolTip": "C:\\moskv\\zd12_Moskvina\\manager\\manager.cpp",
+              "RelativeToolTip": "manager.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-03T10:54:45.173Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
