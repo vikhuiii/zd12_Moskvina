@@ -87,22 +87,28 @@ int main()
                 std::cout << "Ping запущен.\n";
 
                 break;
-
             }
             case 3: {
-                wchar_t appName[] = L"C:\\moskv\\zd12_Moskvina\\manager\\x64\\Debug\\zd12_Moskvina.exe";
-                wchar_t cmd[300];
+                int start, end;
+                std::cout << "Введите начало\n";
+                std::cin >> start;
+                std::cout << "Введите конец\n";
+                std::cin >> end;
 
-                std::wcout << L"Введите диапазон(2 числа) одной строкой\n";
+               // wchar_t appName[] = L"C:\\moskv\\zd12_Moskvina\\manager\\x64\\Debug\\zd12_Moskvina.exe";
+                wchar_t cmd[300];
+                swprintf_s(cmd, L"C:\\moskv\\zd12_Moskvina\\manager\\x64\\Debug\\zd12_Moskvina.exe %d %d", start, end);
+
+                /*std::wcout << L"Введите диапазон(2 числа) одной строкой\n";
                 std::wcin.ignore();
-                std::wcin.getline(cmd, 300);
+                std::wcin.getline(cmd, 300);*/
 
                 STARTUPINFO si;
                 PROCESS_INFORMATION piApp;
                 ZeroMemory(&si, sizeof(STARTUPINFO));
                 si.cb = sizeof(STARTUPINFO);
 
-                if (!CreateProcess(appName, cmd, NULL, NULL, FALSE,
+                if (!CreateProcess(NULL, cmd, NULL, NULL, FALSE,
                     CREATE_NEW_CONSOLE, NULL, NULL, &si, &piApp)) {
                     std::cout << "Ошибка запуска";
                     continue;
@@ -150,10 +156,11 @@ int main()
                     if (idP == processes[i].id) { TerminateProcess(processes[i].hProcess, 0); std::cout << "Успешное завершение\n"; find = true; }
                 }
                 if (!find) std::cout << "Процесс не найден\n";
+                break;
             }
             case 6: {
+
                 for (int i = 0; i < prCount;i++) {
-                    WaitForSingleObject(processes[i].hProcess, INFINITE);
                     CloseHandle(processes[i].hTread);
                     CloseHandle(processes[i].hProcess);
                 }
@@ -162,7 +169,7 @@ int main()
             }
         }  
         
-    }while (true);
+    }while (choice!=6);
 
 }
 

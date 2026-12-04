@@ -11,8 +11,8 @@ int main(int argc, char* argv[])
 		std::cout << "Ошибка\n";
 		return 1;
 	}
-	int start = std::stoi(argv[1]);
-	int end = std::stoi(argv[2]);
+	int start = std::atoi(argv[1]);
+	int end = std::atoi(argv[2]);
 	int count = 0;
 
 	for (int i = start; i <= end; i++) {
@@ -22,9 +22,10 @@ int main(int argc, char* argv[])
 		while (first >= 10) {
 			first = first / 10;
 		}
-		if (first == last) count++;
+		if (first == last) { count++; }
 	}
 	std::cout << "Количество чисел с одинаковой первой и последней цифрой: " << count << std::endl;
 	_getch();
+	return 0;
 }
 
