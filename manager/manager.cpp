@@ -90,7 +90,7 @@ int main()
 
             }
             case 3: {
-                wchar_t appName[] = L"C:\\Users\\emosk\\OneDrive\\Рабочий стол\\учеба\\zd12_Moskvina1\\zd12_Moskvina\\manager\\x64\\Debug\\zd12_Moskvina.exe";
+                wchar_t appName[] = L"C:\\moskv\\zd12_Moskvina\\manager\\x64\\Debug\\zd12_Moskvina.exe";
                 wchar_t cmd[300];
 
                 std::wcout << L"Введите диапазон(2 числа) одной строкой\n";
@@ -103,7 +103,7 @@ int main()
                 si.cb = sizeof(STARTUPINFO);
 
                 if (!CreateProcess(appName, cmd, NULL, NULL, FALSE,
-                    NULL, NULL, NULL, &si, &piApp)) {
+                    CREATE_NEW_CONSOLE, NULL, NULL, &si, &piApp)) {
                     std::cout << "Ошибка запуска";
                     continue;
                 }
@@ -133,9 +133,9 @@ int main()
                         online++;
                     }
                     else status = "Ошибка";
+                    
 
-
-                    std::cout << std::endl;
+                    std::cout <<status<< std::endl;
                 }
                 std::cout << "Работающих процессов: " << online << std::endl;
                 break;
@@ -144,10 +144,12 @@ int main()
                 std::cout << "Введите id процесса\n";
                 int idP;
                 std::cin >> idP;
+                bool find = false;
 
                 for (int i = 0; i < prCount;i++) {
-                    if (idP == processes[i].id) TerminateProcess(processes[i].hProcess, 0);
+                    if (idP == processes[i].id) { TerminateProcess(processes[i].hProcess, 0); std::cout << "Успешное завершение\n"; find = true; }
                 }
+                if (!find) std::cout << "Процесс не найден\n";
             }
             case 6: {
                 for (int i = 0; i < prCount;i++) {
